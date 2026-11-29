@@ -31,7 +31,7 @@
     "aspire:build": "pnpm --dir aspire-apphost run aspire:build"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
+    "@biomejs/biome": "2.6.9",
     "@playwright/test": "1.65.1",
     "typescript": "7.0.2"
   }
