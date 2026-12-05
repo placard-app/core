@@ -31,14 +31,14 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@effect/vitest": "4.1.4",
-    "@testcontainers/postgresql": "12.2.1",
-    "@types/node": "^26.6.6",
+    "@effect/vitest": "4.2.0",
+    "@testcontainers/postgresql": "12.2.2",
+    "@types/node": "^26.6.11",
     "@types/pg": "^8.23.1",
     "@types/sharp": "^0.32.0",
-    "drizzle-kit": "1.0.0-rc.5",
-    "testcontainers": "12.2.1",
+    "drizzle-kit": "1.0.0-rc.6",
+    "testcontainers": "12.2.2",
     "typescript": "7.0.2",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   }
 }
