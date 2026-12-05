@@ -65,7 +65,7 @@ jobs:
             type=gha,scope=placard-check
           cache-to: type=gha,scope=placard-image,mode=max
 
-      - uses: actions/download-artifact@v7
+      - uses: actions/download-artifact@v8
         with:
           name: save-to-placard-chrome
           path: dist-release
