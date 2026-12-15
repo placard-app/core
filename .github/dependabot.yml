@@ -5,6 +5,10 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    ignore:
+      # Aspire 13.6 generates imports for the node.js entry point removed in v9.
+      - dependency-name: "vscode-jsonrpc"
+        update-types: ["version-update:semver-major"]
     groups:
       effect:
         patterns:
