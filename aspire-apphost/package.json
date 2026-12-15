@@ -17,7 +17,7 @@
     "watch": "tsc --watch -p tsconfig.apphost.json"
   },
   "dependencies": {
-    "vscode-jsonrpc": "^10.0.2"
+    "vscode-jsonrpc": "^8.2.1"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
