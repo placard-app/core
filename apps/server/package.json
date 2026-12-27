@@ -22,7 +22,7 @@
     "@placard/module-sdk": "workspace:*",
     "better-auth": "1.7.30",
     "drizzle-orm": "1.0.0-rc.6",
-    "effect": "4.2.1",
+    "effect": "4.2.2",
     "fflate": "^0.8.4",
     "pg": "^8.23.1",
     "pg-boss": "^12.42.2",
